@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Política de Privacidade — Achados Autônomo</title><style>body{font-family:system-ui,Segoe UI,Roboto,sans-serif;max-width:760px;margin:40px auto;padding:0 16px;line-height:1.6;color:#1f2328}h1{font-size:1.7rem}h2{font-size:1.2rem;margin-top:1.6em}code{background:#f0f2f4;padding:1px 4px;border-radius:4px}</style></head><body>
+<h1>Política de Privacidade — Achados Autônomo</h1>
+<p>Última atualização: 11 de dezembro de 2026</p>
+<p><strong>Responsável:</strong> Autonomos (GitHub: benchior-jpg) · <strong>Contato:</strong> https://github.com/benchior-jpg/achados-autonomo-legal/issues (abra uma issue)</p>
+<h2>1. O que é o serviço</h2>
+<p>O Achados Autônomo é uma ferramenta de uso próprio, executada localmente no computador do criador, que prepara vídeos curtos de recomendação de produtos (achados da Shopee) e os envia para a conta do próprio criador no TikTok e para um chat privado do Telegram. Não é um serviço aberto a terceiros e não possui cadastro de usuários.</p>
+<h2>2. Dados que tratamos</h2>
+<ul>
+<li><strong>Token de acesso do TikTok (OAuth 2.0)</strong> da conta do próprio criador, obtido pelo Login Kit com os escopos <code>user.info.basic</code>, <code>video.upload</code> e <code>video.publish</code>. Fica somente no computador do criador (<code>data/tiktok_tokens.json</code>), fora de qualquer repositório.</li>
+<li><strong>Chaves de API</strong> de serviços que o criador contratou (Gemini, Groq, Telegram, TikTok), guardadas no arquivo local <code>.env</code>.</li>
+<li><strong>Dados de produtos</strong> (título, preço, nota, link de afiliado, imagens) vindos de ofertas públicas da Shopee ou de planilha do próprio criador.</li>
+<li><strong>Registros operacionais</strong> (status de cada vídeo, contadores) em banco SQLite local.</li>
+</ul>
+<h2>3. O que não fazemos</h2>
+<p>Não coletamos, lemos, raspamos nem armazenamos dados pessoais de outros usuários do TikTok. Não vendemos nem compartilhamos dados. Não usamos cookies de rastreamento nem anúncios. Não automatizamos curtidas, seguidores ou comentários.</p>
+<h2>4. Com quem os dados trafegam</h2>
+<p>Para funcionar, o conteúdo (textos de produto, roteiro e vídeo finalizado) é enviado aos serviços que o criador escolheu usar: TikTok (Content Posting API), Telegram (Bot API), Google (Gemini, voz sintética) e Groq (texto). Cada serviço trata os dados conforme a sua própria política de privacidade.</p>
+<h2>5. Transparência sobre IA e publicidade</h2>
+<p>Os vídeos podem usar apresentadora, rosto e voz <strong>gerados por inteligência artificial</strong>; todo post leva a marcação &quot;Conteúdo gerado por IA&quot; e, quando enviado ao TikTok, o campo de conteúdo gerado por IA. Os vídeos têm caráter publicitário (links de afiliado) e exibem <code>#publicidade</code>.</p>
+<h2>6. Retenção e exclusão</h2>
+<p>Os dados ficam no computador do criador até que ele os apague. Para revogar o acesso do app, remova-o em TikTok → Configurações e privacidade → Segurança e permissões → Apps e serviços, e apague o arquivo <code>data/tiktok_tokens.json</code>.</p>
+<h2>7. Direitos (LGPD)</h2>
+<p>Você pode pedir acesso, correção ou exclusão de dados pessoais que porventura tenhamos sobre você escrevendo para https://github.com/benchior-jpg/achados-autonomo-legal/issues (abra uma issue).</p>
+<h2>8. Mudanças</h2>
+<p>Alterações nesta política serão publicadas nesta página com nova data.</p>
+</body></html>
